@@ -12,8 +12,7 @@ import {
   ShieldCheck,
   Award,
   Activity,
-  CheckCircle2,
-  Sparkles
+  CheckCircle2
 } from "lucide-react";
 import Link from "next/link";
 import { products, Product } from "@/data/products";
@@ -255,12 +254,7 @@ export default function ProductsPage() {
                     ))}
                   </div>
 
-                  <div className="pt-4 flex items-center justify-between">
-                    <div className="flex items-center gap-2 text-xs font-bold text-slate-500">
-                      <Sparkles className="w-3.5 h-3.5 text-emerald-600" />
-                      <span>{activeProduct.ingredients.length} Active Agents</span>
-                    </div>
-
+                  <div className="pt-4 flex items-center justify-end">
                     <Link
                       href={`/products/${activeProduct.id}`}
                       className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-slate-900 hover:bg-emerald-600 text-white font-black text-xs uppercase tracking-wider shadow-md active:scale-95 transition-all"
